@@ -1,5 +1,4 @@
-# Eclipse, convert 45 magnum to 357 magnum
-- type: entity
+- type: entity # Eclipse, convert 45 magnum to 357 magnum
   name: Fitz Special (.357 magnum)
   parent: BaseWeaponRevolver
   id: WeaponRevolverFitz
@@ -15,7 +14,7 @@
     availableModes:
     - SemiAuto
   - type: RevolverAmmoProvider
-    proto: Cartridge.357_magnumFMJ
+    proto: Cartridge357_magnumFMJ
     capacity: 6
     chambers: [ True, True, True, True, True, True ]
     ammoSlots: [ null, null, null, null, null, null ]
@@ -38,7 +37,7 @@
     availableModes:
     - SemiAuto
   - type: RevolverAmmoProvider
-    proto: Cartridge.357_magnumFMJ
+    proto: Cartridge357_magnumFMJ
     capacity: 4
     chambers: [ True, True, True, True ]
     ammoSlots: [ null, null, null, null ]
@@ -61,7 +60,7 @@
     availableModes:
     - SemiAuto
   - type: RevolverAmmoProvider
-    proto: Cartridge.357_magnumFMJ
+    proto: Cartridge357_magnumFMJ
     chambers: [ True, True, True, True, True, True ]
     ammoSlots: [ null, null, null, null, null, null ]
   - type: StaticPrice
