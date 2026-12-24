@@ -152,34 +152,6 @@
   - Magazine68x52mmPractice
   - AmmoBox68x52mmRubber
   - AmmoBox68x52mmPractice
-  - Magazine46x30mmPistolFMJ
-  #- Magazine46x30mmPistolPlasteelAP #Triad
-  - Magazine46x30mmPistolRubber
-  - Magazine46x30mmPistolIncendiary
-  - Magazine46x30mmPistolPractice
-  - Magazine46x30mmPistolEmpty
-  - Magazine46x30mmPistolUranium
-  - Magazine46x30mmPistolHP
-  - Magazine46x30mmPistolRIP
-  - Magazine46x30mmSubMachineGunFMJ
-  #- Magazine46x30mmSubMachineGunPlasteelAP #Triad, Commented out until a better solution is found
-  - Magazine46x30mmSubMachineGunRubber
-  - Magazine46x30mmSubMachineGunIncendiary
-  - Magazine46x30mmSubMachineGunPractice
-  - Magazine46x30mmSubMachineGunEmpty
-  - Magazine46x30mmSubMachineGunUranium
-  - Magazine46x30mmSubMachineGunTopMountedFMJ
-  - Magazine46x30mmSubMachineGunTopMountedEmpty
-  - Magazine46x30mmSubMachineGunHP
-  - Magazine46x30mmSubMachineGunRIP
-  - AmmoBox46x30mmFMJ
-  #- AmmoBox46x30mmPlasteelAP #Triad, Commented out until a better solution is found
-  - AmmoBox46x30mmRubber
-  - AmmoBox46x30mmIncendiary
-  - AmmoBox46x30mmPractice
-  - AmmoBox46x30mmUranium
-  - AmmoBox46x30mmHP
-  - AmmoBox46x30mmRIP
   - Magazine57x28mmPistolFMJ
   #- Magazine57x28mmPistolPlasteelAP #Triad, Commented out until a better solution is found
   - Magazine57x28mmPistolRubber
@@ -300,9 +272,6 @@
   - Magazine45_magnumPistolUranium
   - SpeedLoader45_magnumUranium
   - AmmoBox45_magnumUranium
-  - Magazine46x30mmPistolUranium
-  - Magazine46x30mmSubMachineGunUranium
-  - AmmoBox46x30mmUranium
   - Magazine57x28mmPistolUranium
   - Magazine57x28mmSubMachineGunUranium
   - AmmoBox57x28mmUranium
@@ -326,9 +295,6 @@
   - Magazine45_magnumPistolEmpty
   - SpeedLoader45_magnumEmpty
   - Magazine68x52mmEmpty
-  - Magazine46x30mmPistolEmpty
-  - Magazine46x30mmSubMachineGunEmpty
-  - Magazine46x30mmSubMachineGunTopMountedEmpty
   - Magazine57x28mmPistolEmpty
   - Magazine57x28mmSubMachineGunEmpty
   - Magazine57x28mmSubMachineGunTopMountedEmpty
@@ -362,9 +328,6 @@
   - AmmoBox45_magnumPractice
   - Magazine68x52mmPractice
   - AmmoBox68x52mmPractice
-  - Magazine46x30mmPistolPractice
-  - Magazine46x30mmSubMachineGunPractice
-  - AmmoBox46x30mmPractice
   - Magazine57x28mmPistolPractice
   - Magazine57x28mmSubMachineGunPractice
   - AmmoBox57x28mmPractice
@@ -395,9 +358,6 @@
   - Magazine45_magnumPistolIncendiary
   - SpeedLoader45_magnumIncendiary
   - AmmoBox45_magnumIncendiary
-  - Magazine46x30mmPistolIncendiary
-  - Magazine46x30mmSubMachineGunIncendiary
-  - AmmoBox46x30mmIncendiary
   - Magazine57x28mmPistolIncendiary
   - Magazine57x28mmSubMachineGunIncendiary
   - AmmoBox57x28mmIncendiary
@@ -426,9 +386,6 @@
   - AmmoBox45_magnumRubber
   - Magazine68x52mmRubber
   - AmmoBox68x52mmRubber
-  - Magazine46x30mmPistolRubber
-  - Magazine46x30mmSubMachineGunRubber
-  - AmmoBox46x30mmRubber
   - Magazine57x28mmPistolRubber
   - Magazine57x28mmSubMachineGunRubber
   - AmmoBox57x28mmRubber
@@ -464,10 +421,6 @@
   - AmmoBox45_magnumFMJ
   - Magazine68x52mmFMJ
   - AmmoBox68x52mmFMJ
-  - Magazine46x30mmPistolFMJ
-  - Magazine46x30mmSubMachineGunFMJ
-  - Magazine46x30mmSubMachineGunTopMountedFMJ
-  - AmmoBox46x30mmFMJ
   - Magazine57x28mmPistolFMJ
   - Magazine57x28mmSubMachineGunFMJ
   - Magazine57x28mmSubMachineGunTopMountedFMJ
@@ -506,9 +459,6 @@
   - Magazine68x52mmPlasteelAP
   - AmmoBox68x52mmPlasteelAP
   - SpeedLoader45_magnumPlasteelAP
-  #- Magazine46x30mmPistolPlasteelAP #Triad, Commented out until a better solution is found
-  #- Magazine46x30mmSubMachineGunPlasteelAP #Triad, Commented out until a better solution is found
-  #- AmmoBox46x30mmPlasteelAP #Triad, Commented out until a better solution is found
   #- Magazine57x28mmPistolPlasteelAP #Triad, Commented out until a better solution is found
   #- Magazine57x28mmSubMachineGunPlasteelAP #Triad, Commented out until a better solution is found
   #- AmmoBox57x28mmPlasteelAP #Triad, Commented out until a better solution is found
@@ -540,9 +490,6 @@
   - AmmoBox45_magnumHP
   - Magazine68x52mmHP
   - AmmoBox68x52mmHP
-  - Magazine46x30mmPistolHP
-  - Magazine46x30mmSubMachineGunHP
-  - AmmoBox46x30mmHP
   - Magazine57x28mmPistolHP
   - Magazine57x28mmSubMachineGunHP
   - AmmoBox57x28mmHP
@@ -571,9 +518,6 @@
   - AmmoBox45_magnumRIP
   - Magazine68x52mmRIP
   - AmmoBox68x52mmRIP
-  - Magazine46x30mmPistolRIP
-  - Magazine46x30mmSubMachineGunRIP
-  - AmmoBox46x30mmRIP
   - Magazine57x28mmPistolRIP
   - Magazine57x28mmSubMachineGunRIP
   - AmmoBox57x28mmRIP
@@ -614,10 +558,6 @@
   - AmmoBox45_magnumFMJ
   - Magazine68x52mmFMJ
   - AmmoBox68x52mmFMJ
-  - Magazine46x30mmPistolFMJ
-  - Magazine46x30mmSubMachineGunFMJ
-  - Magazine46x30mmSubMachineGunTopMountedFMJ
-  - AmmoBox46x30mmFMJ
   - Magazine57x28mmPistolFMJ
   - Magazine57x28mmSubMachineGunFMJ
   - Magazine57x28mmSubMachineGunTopMountedFMJ
@@ -674,9 +614,6 @@
   - AmmoBox45_magnumPractice
   - Magazine68x52mmPractice
   - AmmoBox68x52mmPractice
-  - Magazine46x30mmPistolPractice
-  - Magazine46x30mmSubMachineGunPractice
-  - AmmoBox46x30mmPractice
   - Magazine57x28mmPistolPractice
   - Magazine57x28mmSubMachineGunPractice
   - AmmoBox57x28mmPractice
@@ -705,9 +642,6 @@
   - Magazine45_magnumPistolHighCapacityEmpty # Triad
   - SpeedLoader45_magnumEmpty
   - Magazine68x52mmEmpty
-  - Magazine46x30mmPistolEmpty
-  - Magazine46x30mmSubMachineGunEmpty
-  - Magazine46x30mmSubMachineGunTopMountedEmpty
   - Magazine57x28mmPistolEmpty
   - Magazine57x28mmSubMachineGunEmpty
   - Magazine57x28mmSubMachineGunTopMountedEmpty
@@ -739,9 +673,6 @@
   - AmmoBox45_magnumRubber
   - Magazine68x52mmRubber
   - AmmoBox68x52mmRubber
-  - Magazine46x30mmPistolRubber
-  - Magazine46x30mmSubMachineGunRubber
-  - AmmoBox46x30mmRubber
   - Magazine57x28mmPistolRubber
   - Magazine57x28mmSubMachineGunRubber
   - AmmoBox57x28mmRubber
@@ -773,9 +704,6 @@
   - Magazine45_magnumPistolHighCapacityHP # Triad
   - SpeedLoader45_magnumHP
   - AmmoBox45_magnumHP
-  - Magazine46x30mmPistolHP
-  - Magazine46x30mmSubMachineGunHP
-  - AmmoBox46x30mmHP
   - Magazine57x28mmPistolHP
   - Magazine57x28mmSubMachineGunHP
   - AmmoBox57x28mmHP
@@ -820,9 +748,6 @@
   # - Magazine45_magnumPistolHighCapacityUranium # Triad
   - SpeedLoader45_magnumUranium
   - AmmoBox45_magnumUranium
-  - Magazine46x30mmPistolUranium
-  - Magazine46x30mmSubMachineGunUranium
-  - AmmoBox46x30mmUranium
   - Magazine57x28mmPistolUranium
   - Magazine57x28mmSubMachineGunUranium
   - AmmoBox57x28mmUranium
@@ -857,9 +782,6 @@
   # - Magazine45_magnumPistolHighCapacityIncendiary # Triad
   - SpeedLoader45_magnumIncendiary
   - AmmoBox45_magnumIncendiary
-  - Magazine46x30mmPistolIncendiary
-  - Magazine46x30mmSubMachineGunIncendiary
-  - AmmoBox46x30mmIncendiary
   - Magazine57x28mmPistolIncendiary
   - Magazine57x28mmSubMachineGunIncendiary
   - AmmoBox57x28mmIncendiary
@@ -890,9 +812,6 @@
   - SpeedLoader45_magnumPlasteelAP
   - Magazine68x52mmPlasteelAP
   - AmmoBox68x52mmPlasteelAP
-  # - Magazine46x30mmPistolPlasteelAP #Triad
-  # - Magazine46x30mmSubMachineGunPlasteelAP #Triad
-  # - AmmoBox46x30mmPlasteelAP #Triad
   # - Magazine57x28mmPistolPlasteelAP #Triad
   # - Magazine57x28mmSubMachineGunPlasteelAP #Triad
   # - AmmoBox57x28mmPlasteelAP #Triad
@@ -931,9 +850,6 @@
   - AmmoBox45_magnumRIP
   - Magazine68x52mmRIP
   - AmmoBox68x52mmRIP
-  - Magazine46x30mmPistolRIP
-  - Magazine46x30mmSubMachineGunRIP
-  - AmmoBox46x30mmRIP
   - Magazine57x28mmPistolRIP
   - Magazine57x28mmSubMachineGunRIP
   - AmmoBox57x28mmRIP
@@ -990,7 +906,6 @@
   - AmmoBox9x19mmBigFMJ
   - AmmoBox45_ACPBigFMJ
   - AmmoBox45_magnumBigFMJ
-  - AmmoBox46x30mmBigFMJ
   - AmmoBox556x45mmBigFMJ
 #  - AmmoBox57x28mmBigFMJ
   - AmmoBox635x40mmCaselessBig #PDV

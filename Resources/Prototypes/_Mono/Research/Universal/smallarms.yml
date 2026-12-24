@@ -23,9 +23,6 @@
   - SpeedLoader45_magnumPlasteelAP
   - Magazine68x52mmPlasteelAP
   - AmmoBox68x52mmPlasteelAP
-  # - Magazine46x30mmPistolPlasteelAP #Triad
-  # - Magazine46x30mmSubMachineGunPlasteelAP #Triad
-  # - AmmoBox46x30mmPlasteelAP #Triad
   # - Magazine57x28mmPistolPlasteelAP #Triad
   # - Magazine57x28mmSubMachineGunPlasteelAP #Triad
   # - AmmoBox57x28mmPlasteelAP #Triad
@@ -68,9 +65,6 @@
 #  - Magazine45_magnumPistolSynthAP
 #  - AmmoBox45_magnumSynthAP
 #  - SpeedLoader45_magnumSynthAP
-#  - Magazine46x30mmPistolSynthAP
-#  - Magazine46x30mmSubMachineGunSynthAP
-#  - AmmoBox46x30mmSynthAP
 #  - Magazine57x28mmPistolSynthAP
 #  - Magazine57x28mmSubMachineGunSynthAP
 #  - AmmoBox57x28mmSynthAP
@@ -109,9 +103,6 @@
   - AmmoBox45_magnumRIP
   - Magazine68x52mmRIP
   - AmmoBox68x52mmRIP
-  - Magazine46x30mmPistolRIP
-  - Magazine46x30mmSubMachineGunRIP
-  - AmmoBox46x30mmRIP
   - Magazine57x28mmPistolRIP
   - Magazine57x28mmSubMachineGunRIP
   - AmmoBox57x28mmRIP
@@ -151,9 +142,6 @@
   # - Magazine45_magnumPistolHighCapacityIncendiary # Triad
   - SpeedLoader45_magnumIncendiary
   - AmmoBox45_magnumIncendiary
-  - Magazine46x30mmPistolIncendiary
-  - Magazine46x30mmSubMachineGunIncendiary
-  - AmmoBox46x30mmIncendiary
   - Magazine57x28mmPistolIncendiary
   - Magazine57x28mmSubMachineGunIncendiary
   - AmmoBox57x28mmIncendiary
@@ -196,9 +184,6 @@
   # - Magazine45_magnumPistolHighCapacityUranium # Triad
   - SpeedLoader45_magnumUranium
   - AmmoBox45_magnumUranium
-  - Magazine46x30mmPistolUranium
-  - Magazine46x30mmSubMachineGunUranium
-  - AmmoBox46x30mmUranium
   - Magazine57x28mmPistolUranium
   - Magazine57x28mmSubMachineGunUranium
   - AmmoBox57x28mmUranium
