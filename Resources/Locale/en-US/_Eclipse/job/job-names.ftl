@@ -1,0 +1,15 @@
+job-name-borg = Borg
+job-name-combat-medic = Combat Medic
+job-name-doctor = Doctor
+job-name-engineer = Technician
+job-name-salvagespec = Salvager
+job-name-technical-assistant = Engineering Trainee
+job-name-helmsman = Helmsman
+JobCombatMedic = Combat Medic
+JobHelmsman = Helmsman
+JobDirectorOfCare = Director of Care
+JobJanitorOld = Janitor
+JobMedicalDoctor = Doctor
+JobSalvageSpecialist = Salvager
+JobStationEngineer = Technician
+JobTechnicalAssistant = Engineering Trainee

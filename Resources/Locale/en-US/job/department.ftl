@@ -1,5 +1,3 @@
-department-Cargo = Cargo
-department-Civilian = Civilian
 # department-Command = Command # Frontier: redefined in _NF
 department-CentralCommand = TFA High Command
 department-Engineering = Engineering

@@ -45,7 +45,7 @@ public sealed partial class StationRecordsSystem : SharedStationRecordsSystem
     [Dependency] private SectorServiceSystem _sectorService = default!; // Frontier
     [Dependency] private ForensicsSystem _forensics = default!; // Frontier
 
-    static readonly ProtoId<JobPrototype>[] FakeJobIds = ["Contractor", "Pilot", "Mercenary"]; // Frontier
+    static readonly ProtoId<JobPrototype>[] FakeJobIds = ["TechnicalAssistant", "MedicalIntern", "ResearchAssistant", "Helmsman"]; // Frontier // Eclipse: Contractor<new-player roles, Pilot<Helmsman, Mercenary deleted
 
     public override void Initialize()
     {

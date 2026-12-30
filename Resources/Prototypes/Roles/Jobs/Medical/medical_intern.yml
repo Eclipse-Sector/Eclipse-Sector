@@ -4,22 +4,26 @@
   description: job-description-intern
   playTimeTracker: JobMedicalIntern
   requirements:
-  #    - !type:DepartmentTimeRequirement
-  #      department: Medical
-  #      time: 54000 # 15 hrs
-  #      inverted: true # stop playing intern if you're good at med!
-  - !type:OverallPlaytimeRequirement # Frontier
-    time: 10800 # Frontier
+  # Eclipse: new-player role, no minimum playtime; locks after 15 hrs in Medical.
+  - !type:DepartmentTimeRequirement
+    department: Medical
+    time: 54000 # 15 hrs
+    inverted: true
+  # - !type:OverallPlaytimeRequirement # Frontier
+  #   time: 10800 # Frontier
+  # End Eclipse
   startingGear: MedicalInternGear
   icon: "JobIconMedicalIntern"
-  supervisors: job-supervisors-medicine
+  supervisors: job-supervisors-doc # Eclipse: medicine<doc
   canBeAntag: false
   # access: # Frontier
   # - Medical # Frontier
   # - Maintenance # Frontier
-  setPreference: false # Frontier
+  # setPreference: false # Frontier # Eclipse: selectable on the Eclipse ship
   accessGroups: # Frontier
-  - GeneralAccess # Frontier
+  # - GeneralAccess # Frontier # Eclipse: replaced by Eclipse department access
+  - CommonAccess # Eclipse
+  - MedicalAccess # Eclipse
   special:
   - !type:AddComponentSpecial
     components:

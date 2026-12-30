@@ -16,7 +16,7 @@
 - type: gameMap
   id: NFDev
   mapName: NFDev
-  mapPath: /Maps/_Triad/Test/dev_map.yml # Triad : Change from Mono to Triad, practically the same
+  mapPath: /Maps/_Eclipse/Test/dev_map.yml # Eclipse : changed to Eclipse one. Practically the same as well
   minPlayers: 0
   stations:
     NFDev:
@@ -29,23 +29,18 @@
           gridPath: /Maps/_Mono/POI/surface_outpost_desert.yml
         - type: StationJobs
           availableJobs:
-            Contractor: [ -1, -1 ]
             Borg: [ -1, -1]
-            StationRepresentative: [ -1, -1 ]
-            StationTrafficController: [ -1, -1 ]
             DirectorOfCare: [ -1, -1 ]
-            MdMedic: [ -1, -1 ] # mono
             # SecurityGuard: [ -1, -1 ] Triad
-            CCServiceWorker: [ -1, -1 ]
             NFJanitor: [ -1, -1 ]
-            MailCarrier: [ -1, -1 ]
-            TdfChiefEnforcer: [ -1, -1]
-            TdfLieutenant: [ -1, -1]
-            TdfPatrolTeamLeader: [ -1, -1]
-            TdfMedic: [ -1, -1]
+            # Eclipse: Helmsman and the trainee roles, for testing.
+            Helmsman: [ -1, -1 ]
+            TechnicalAssistant: [ -1, -1 ]
+            MedicalIntern: [ -1, -1 ]
+            SecurityCadet: [ -1, -1 ]
+            ResearchAssistant: [ -1, -1 ]
+            # End Eclipse
             # NFDetective: [ -1, -1] Mono
-            TdfEnforcer: [ -1, -1]
-            TdfCadet: [ -1, -1] # Triad
             # PublicAffairsLiaison: [ -1, -1] Mono
             # PirateCaptain: [ -1, -1]
             # PirateFirstMate: [ -1, -1]

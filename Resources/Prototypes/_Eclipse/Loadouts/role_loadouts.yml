@@ -1,0 +1,31 @@
+- type: roleLoadout
+  id: JobCombatMedic
+  groups:
+  - GroupTankHarness
+  - MedicalDoctorHead
+  - MedicalMask
+  - MedicalDoctorJumpsuit
+  - MedicalGloves
+  - MedicalBackpack
+  - CombatMedicOuterClothing
+  - MedicalShoes
+  - MedicalDoctorPDA
+  - Glasses
+  - SurvivalMedical
+  - Trinkets
+  - GroupSpeciesBreathToolMedical
+
+- type: roleLoadout
+  id: JobHelmsman
+  groups:
+  - HelmsmanHead
+  - HelmsmanNeck
+  - HelmsmanJumpsuit
+  - HelmsmanBackpack
+  - HelmsmanOuterClothing
+  - HelmsmanShoes
+  - HelmsmanGloves
+  - HelmsmanGlasses
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
